@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main(){
+    int a ,b ,c;
+    int i=0;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d",&a,&b,&c);
+    if((a>b && a<c) || (a>c && a<b)){
+        printf("%d is the middle number",a);
+    }
+    else if((b>a && b<c) || (b>c && b<a)){
+        printf("%d is the middle number",b);
+    }
+    else{
+        printf("%d is the middle number",c);
+    }
+}
